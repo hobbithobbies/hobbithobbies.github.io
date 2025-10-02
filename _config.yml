@@ -1,0 +1,11 @@
+title: Alex Rolsson
+description: Habbits and hobbies for the hobbits
+url: https://hobbithobbies.github.io
+theme: minima
+minima:
+  skin: auto
+show_excerpts: true
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
